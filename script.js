@@ -12,7 +12,7 @@ const student = {
     roll: document.getElementById("inputRoll").value.trim()
 };
 
-    const response = await fetch("http://127.0.0.1:8000/student/", {
+    const response = await fetch("https://sms-cqlo.onrender.com/student/", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(student)
@@ -30,7 +30,7 @@ const student = {
 });
 
 async function loadStudents(){
-        const response= await fetch("http://127.0.0.1:8000/student/");
+        const response= await fetch("https://sms-cqlo.onrender.com/student/");
         const students= await response.json();
         const table=document.getElementById("studentTable");
         table.innerHTML="";
